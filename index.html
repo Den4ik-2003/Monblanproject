@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monblanproject</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <img loading="lazy" class="bubble1" src="images/bouble1.svg" alt="" />
+    <img loading="lazy" class="bubble2" src="images/bouble2.svg" alt="" />
+
+    <div>
+      <div class="profile-header">
+        <div class="profile-banner-bg"></div>
+        <div class="profile-banner page">
+          <div class="profile-logo" style="position:relative;z-index:2;">
+            <img loading="lazy" src="images/logo.png" alt="Logo" />
+          </div>
+          <div class="profile-data">
+            <div class="profile-title-row">
+              <span class="profile-name">monblanproject</span>
+              <span class="start-badge">Start on: 17.02.2016</span>
+            </div>
+            <div class="profile-stats">
+              <div class="stat"><span class="stat-num">870</span><span class="stat-label">posts</span></div>
+              <div class="stat"><span class="stat-num">11,787</span><span class="stat-label">followers</span></div>
+              <div class="stat"><span class="stat-num">112</span><span class="stat-label">following</span></div>
+            </div>
+            <div class="dates">
+              <span class="toolbar-label">Date</span>
+              <div class="dates2">
+                <div class="date-wrap-outer" id="fromWrap">
+                  <div class="date-wrap">
+                    <input type="text" id="fromInput" placeholder="from" readonly />
+                    <span class="clear-btn" id="clearFrom"><img loading="lazy" src="images/close.svg" alt="Close" /></span>
+                    <span class="cal-icon" id="triggerFrom"><img loading="lazy" src="images/calendar.svg" alt="Calendar" /></span>
+                  </div>
+                </div>
+                <div class="date-wrap-outer" id="toWrap">
+                  <div class="date-wrap">
+                    <input type="text" id="toInput" placeholder="09_08_2016" readonly />
+                    <span class="clear-btn" id="clearTo"><img loading="lazy" src="images/close.svg" alt="Close" /></span>
+                    <span class="cal-icon" id="triggerTo"><img loading="lazy" src="images/calendar.svg" alt="Calendar" /></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-btns page">
+        <button class="view-btn active" id="gridBtn" onclick="setView('grid')">
+          <div class="icon-grid">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+        </button>
+        <button class="view-btn" id="listBtn" onclick="setView('list')">
+          <div class="icon-list">
+            <div class="icon-list-row"><div class="icon-list-square"></div><div class="icon-list-line"></div></div>
+            <div class="icon-list-row"><div class="icon-list-square"></div><div class="icon-list-line"></div></div>
+            <div class="icon-list-row"><div class="icon-list-square"></div><div class="icon-list-line"></div></div>
+          </div>
+        </button>
+      </div>
+
+      <div id="postsContainer" class="page">
+        <div class="posts-grid" id="gridView">
+
+          <div class="post-card" data-id="0">
+            <img loading="lazy" class="post-img" src="images/img1.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="1">
+            <img loading="lazy" class="post-img" src="images/img2.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="2">
+            <img loading="lazy" class="post-img" src="images/img3.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="3">
+            <img loading="lazy" class="post-img" src="images/img4.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="4">
+            <img loading="lazy" class="post-img" src="images/img5.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="5">
+            <img loading="lazy" class="post-img" src="images/img6.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="6">
+            <img loading="lazy" class="post-img" src="images/img7.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+          <div class="post-card" data-id="7">
+            <img loading="lazy" class="post-img" src="images/img8.jpg" alt="post">
+            <div class="post-meta">
+              <div class="post-dates"><span>Today</span><span>9-08-2016</span></div>
+              <div class="post-stats">
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span class="likes">128</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span class="comments">31</span></div>
+                </div>
+                <div class="post-stat-col">
+                  <div class="post-stat-item"><img loading="lazy" src="images/like.svg"><span>67</span></div>
+                  <div class="post-stat-item"><img loading="lazy" src="images/comment.svg"><span>22</span></div>
+                </div>
+              </div>
+              <div class="post-upload"><span>Image upload</span><span class="post2">11-04-2016</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="load-more" onclick="loadMore()">LOAD MORE</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
